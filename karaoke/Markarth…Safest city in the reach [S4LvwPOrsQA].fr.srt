@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:03,628
+Garde: Voici Markarth, voyageur. La ville la plus sûre de la Crevasse.
+
+2
+00:00:03,658 --> 00:00:05,747
+Powdur: La ville la plus sûre de la Crevasse ?
+
+3
+00:00:07,006 --> 00:00:07,856
+Powdur: Aaa...
+
+4
+00:00:09,675 --> 00:00:10,455
+Powdur: Oh mon dieu !
+
+5
+00:00:14,565 --> 00:00:16,904
+Weylin: Je saigne pour les habitants de la Crevasse !
+
+6
+00:00:18,254 --> 00:00:21,593
+Cultiste: Vous, là ! Vous êtes celui qu'on appelle Enfant de Dragon ?
+
+7
+00:00:21,909 --> 00:00:22,409
+Powdur: Uuh !
+
+8
+00:00:23,326 --> 00:00:24,375
+Powdur: Euh, oui !
+
+9
+00:00:24,208 --> 00:00:27,497
+Cultiste: Vos mensonges tombent dans les oreilles d'un sourd, Imposteur.
+
+10
+00:00:28,697 --> 00:00:29,947
+Eltrys: Oh, je crois que vous avez fait tomber ceci-
+
+11
+00:00:30,566 --> 00:00:31,136
+Powdur: AAAA !
+
+12
+00:00:33,205 --> 00:00:34,595
+Powdur: C'est quoi cette merde ?
+
+13
+00:00:39,592 --> 00:00:42,222
+Powdur: Je croyais que c'était la ville la plus sûre de la Crevasse ?
+
+14
+00:00:42,941 --> 00:00:44,061
+Powdur: Qu'est-ce qu'il se passe ?!
